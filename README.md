@@ -49,7 +49,7 @@
 <p>Minecraft 模组开发，探索数据与自动化的更多可能。</p>
 <p><code>Minecraft</code> &nbsp; <code>Mod development</code></p>
 <p>
-  <img src="https://img.shields.io/badge/Stars-7-83b84c?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Stars: 7" />
+  <img src="https://img.shields.io/badge/Stars-6-83b84c?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Stars: 6" />
   <img src="https://img.shields.io/badge/Forks-5-5596c9?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Forks: 5" />
   <img src="https://img.shields.io/badge/Updated-2026--12--02-4f9b85?style=flat-square" alt="Updated: 2026-12-02" />
 </p>
